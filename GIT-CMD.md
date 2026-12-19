@@ -9,3 +9,4 @@ git checkout -b <branch-name> - swich to  branch
 git remote remove origin - remove origin repo
 git remote -v - return remote repo link
 
+git checkout - undo changes
